@@ -27,6 +27,11 @@ layout: default
     {% endif %}
   </div>
 
+  {% if page.listLinks and page.listLinks.size > 0 %}
+  <div class="hub-section"><h2>비교해 보기</h2><div class="hub-chips">
+    {% for l in page.listLinks %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }}</a>{% endfor %}
+  </div></div>
+  {% endif %}
   <div class="ad-slot">
     {% include ad.html %}
   </div>

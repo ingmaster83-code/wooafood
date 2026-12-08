@@ -20,6 +20,11 @@ layout: default
     {% include ad.html %}
   </div>
 
+  {% if page.kindList and page.kindList.size > 0 %}
+  <div class="hub-section"><h2>종류별 칼로리</h2><div class="hub-chips">
+    {% for l in page.kindList %}<a href="{{ l.url }}" class="hub-chip">{{ l.name }} <b>{{ l.count }}</b></a>{% endfor %}
+  </div></div>
+  {% endif %}
   <p id="itemCount" style="font-size:.87rem;color:#6B7280;margin-bottom:16px;"></p>
 
   <div class="camp-grid" id="itemGrid">
