@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wooafood.wooahouse.com/sitemap.xml
+Sitemap: https://wooafood.wooahouse.com/sitemap-product-1.xml

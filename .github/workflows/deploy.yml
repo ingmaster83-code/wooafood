@@ -21,6 +21,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: 가공식품 영양성분 페이지 생성 (product/, sitemap-product-*.xml)
+        run: python scripts/build_processed_site.py
+
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:

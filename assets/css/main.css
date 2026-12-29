@@ -475,3 +475,16 @@ a.hub-chip:hover{border-color:var(--primary,#16A34A);color:var(--primary,#16A34A
 .hub-table th,.hub-table td{padding:9px 12px;border-bottom:1px solid #F3F4F6;text-align:left;vertical-align:top;}
 .hub-table th{background:#F9FAFB;font-weight:700;color:#374151;white-space:nowrap;}
 .hub-table a{color:inherit;font-weight:600;}
+
+/* ===== 가공식품 페이지 ===== */
+.nt-wrap{overflow-x:auto;}
+.nt{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+.nt th,.nt td{border-bottom:1px solid var(--border);padding:7px 8px;text-align:left;}
+.nt th{background:var(--primary-light);font-weight:700;white-space:nowrap;}
+.nt-note{font-size:.8rem;color:var(--text-muted);margin-top:8px;}
+.nt-boxes{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;text-align:center;margin-bottom:16px;}
+.nt-boxes p{font-size:.85rem;color:var(--text-muted);}
+.nt-boxes b{font-size:2rem;color:#EA580C;}
+.nt-src{font-size:.85rem;margin-top:20px;}
+.nt-search{margin-bottom:8px;}
+.nt-results a{display:block;padding:8px 4px;border-bottom:1px solid var(--border);}

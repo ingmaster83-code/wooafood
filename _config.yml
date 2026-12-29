@@ -17,6 +17,13 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
+# 가공식품 페이지는 sitemap-product-*.xml 에 따로 있다 (sitemap.xml 5만 개 한도)
+defaults:
+  - scope:
+      path: "product"
+    values:
+      sitemap: false
+
 exclude:
   - Gemfile
   - Gemfile.lock

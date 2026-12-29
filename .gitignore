@@ -1,4 +1,7 @@
 _site/
+product/
+sitemap-product-*.xml
+_rawdata/processed_raw.jsonl.gz
 .jekyll-cache/
 .sass-cache/
 .bundle/
